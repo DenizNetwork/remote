@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Web RDP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="rdp-window" id="rdpWindow">
+        
+        <div class="window-header" id="dragHandle">
+            <div class="title">Remote Desktop Gateway</div>
+            <div class="controls">
+                <span class="dot minimize"></span>
+                <span class="dot maximize"></span>
+                <span class="dot close"></span>
+            </div>
+        </div>
+
+        <div class="window-content">
+            <div class="avatar-container">
+                <div class="avatar">💻</div>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="ip" required>
+                <label>IP Address or Hostname</label>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="username" required>
+                <label>Username</label>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" required>
+                <label>Password</label>
+            </div>
+
+            <button class="btn-connect" id="connectBtn">Connect to Host</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
